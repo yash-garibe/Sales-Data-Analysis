@@ -1,0 +1,252 @@
+order_id,order_date,customer_name,city,product_name,category,quantity,unit_price,discount_pct,payment_method
+1,2026-05-29,Customer_06,Solapur,Desk,Furniture,3,11000,0.05,Debit Card
+2,2026-07-16,Customer_27,Nagpur,Mouse,Accessories,1,700,0,Debit Card
+3,2026-10-10,Customer_02,Mumbai,Office Chair,Furniture,4,8500,0,Credit Card
+4,2026-12-18,Customer_07,Nashik,Keyboard,Accessories,5,1500,0.15,UPI
+5,2026-02-11,Customer_17,Nagpur,Mouse,Accessories,3,700,0.1,Credit Card
+6,2026-01-10,Customer_14,Nashik,Desk,Furniture,5,11000,0.05,UPI
+7,2026-07-11,Customer_19,Pune,Office Chair,Furniture,1,8500,0.1,Cash
+8,2026-04-20,Customer_08,Solapur,Monitor,Electronics,1,12000,0.15,Debit Card
+9,2026-05-22,Customer_07,Solapur,Laptop,Electronics,3,55000,0,Credit Card
+10,2026-06-13,Customer_06,Nashik,Headphones,Accessories,3,2500,0.05,UPI
+11,2026-01-26,Customer_25,Nashik,Headphones,Accessories,3,2500,0,UPI
+12,2026-11-21,Customer_02,Mumbai,USB Drive,Accessories,3,500,0.1,Debit Card
+13,2026-01-11,  Customer_20  ,Solapur,Headphones,Accessories,1,2500,0.1,Credit Card
+14,2026-07-20,Customer_06,Mumbai,Desk,Furniture,4,11000,0.15,Debit Card
+15,2026-01-26,Customer_27,Solapur,Keyboard,Accessories,1,1500,0,Debit Card
+16,2026-03-24,Customer_30,Nagpur,Office Chair,Furniture,3,8500,0,UPI
+17,2026-09-03,Customer_03,Solapur,Headphones,Accessories,3,2500,0.1,UPI
+18,2026-05-16,Customer_19,Mumbai,Monitor,Electronics,2,12000,0.15,Debit Card
+19,2026-07-21,Customer_27,Nagpur,Laptop,Electronics,4,55000,0.15,Credit Card
+20,2026-02-09,Customer_15,Mumbai,Desk,Furniture,5,11000,0.1,Credit Card
+21,2026-07-06,Customer_20,Pune,USB Drive,Accessories,3,500,0,Cash
+22,2026-03-28,Customer_30,Solapur,Laptop,Electronics,3,55000,0.15,Credit Card
+23,2026-04-19,Customer_10,Nagpur,Office Chair,Furniture,3,8500,0,Debit Card
+24,2026-09-23,Customer_04,Solapur,USB Drive,Accessories,5,500,0,UPI
+25,2026-04-02,Customer_15,Nagpur,Monitor,Electronics,5,12000,0.15,Cash
+26,2026-09-01,Customer_15,Pune,Keyboard,Accessories,5,1500,0.15,Debit Card
+27,2026-08-28,Customer_11,Nashik,Headphones,Accessories,2,2500,0,Credit Card
+28,2026-09-23,Customer_22,pune,Laptop,Electronics,3,55000,0,UPI
+29,2026-11-10,Customer_07,Pune,Mouse,Accessories,4,700,0.05,UPI
+30,2026-11-29,Customer_01,Nagpur,USB Drive,Accessories,5,500,0,UPI
+31,2026-01-31,Customer_07,Solapur,Desk,Furniture,1,11000,0.15,Debit Card
+32,2026-10-06,Customer_19,Nagpur,Headphones,Accessories,3,2500,0.05,Cash
+33,2026-02-11,Customer_25,Pune,Laptop,Electronics,5,55000,0.05,Debit Card
+34,2026-06-21,Customer_05,Solapur,Office Chair,Furniture,3,8500,0,Credit Card
+35,2026-03-05,Customer_09,Mumbai,USB Drive,Accessories,3,500,0.1,UPI
+36,2026-09-05,Customer_12,Mumbai,Desk,Furniture,3,11000,0,Credit Card
+37,2026-08-12,Customer_15,Solapur,Keyboard,Accessories,3,1500,0,Cash
+38,2026-03-26,Customer_19,Solapur,Keyboard,Accessories,5,1500,0,Debit Card
+39,2026-02-03,Customer_20,Mumbai,USB Drive,Accessories,3,500,0.1,Credit Card
+40,2026-10-08,Customer_11,Solapur,Keyboard,Accessories,2,1500,0.1,Cash
+41,2026-09-11,Customer_09,Solapur,Keyboard,Accessories,3,1500,0,Credit Card
+42,2026-06-21,Customer_16,Pune,Office Chair,Furniture,1,8500,0,upi
+43,2026-05-05,Customer_06,Pune,Mouse,Accessories,5,700,0.1,Debit Card
+44,2026-08-25,Customer_11,Mumbai,Mouse,Accessories,3,700,0.05,Credit Card
+45,2026-06-16,Customer_30,Solapur,Headphones,Accessories,3,2500,0.1,Credit Card
+46,2026-05-02,Customer_07,Mumbai,Desk,Furniture,1,11000,0.05,Debit Card
+47,2026-02-10,Customer_10,Nagpur,Desk,Furniture,4,11000,0.05,Credit Card
+48,2026-10-19,Customer_19,Pune,Office Chair,Furniture,1,8500,0,Debit Card
+49,2026-11-09,Customer_09,Nashik,USB Drive,Accessories,4,500,0.1,Cash
+50,2026-04-07,Customer_07,Nashik,Keyboard,Accessories,4,1500,0,Credit Card
+51,2026-08-22,Customer_22,Mumbai,Monitor,Electronics,4,12000,0,Debit Card
+52,2026-08-15,Customer_27,Pune,Keyboard,Accessories,5,1500,0.1,Credit Card
+53,2026-04-27,Customer_22,Nagpur,Monitor,Electronics,4,12000,0.1,Cash
+54,2026-06-17,Customer_13,Mumbai,USB Drive,Accessories,3,500,0,Credit Card
+55,2026-02-20,Customer_14,Nagpur,USB Drive,Accessories,1,500,0.1,UPI
+56,2026-05-16,,Mumbai,Keyboard,Accessories,4,1500,0,Credit Card
+57,2026-01-19,Customer_28,Pune,Keyboard,Accessories,3,1500,0,Debit Card
+58,2026-06-01,Customer_28,Solapur,USB Drive,Accessories,1,500,0,Debit Card
+59,2026-05-15,Customer_26,Solapur,Headphones,Accessories,4,2500,0.15,UPI
+60,2026-10-01,Customer_20,Pune,Laptop,Electronics,5,55000,0.05,UPI
+61,2026-06-29,Customer_29,Nagpur,Headphones,Accessories,3,2500,0.15,Credit Card
+62,2026-07-10,Customer_16,Nagpur,Mouse,Accessories,1,700,0.05,Debit Card
+63,2026-01-05,Customer_20,Pune,USB Drive,Accessories,3,500,0,Debit Card
+64,2026-11-09,Customer_18,Pune,Keyboard,Accessories,4,1500,0,UPI
+65,2026-03-15,Customer_21,Mumbai,Desk,Furniture,1,11000,0.1,Cash
+66,2026-10-31,Customer_04,Pune,Laptop,Electronics,3,55000,0,Credit Card
+67,2026-11-26,Customer_10,Nashik,USB Drive,Accessories,,500,0.05,Debit Card
+68,2026-07-16,Customer_01,Nagpur,Laptop,Electronics,4,55000,0,UPI
+69,2026-08-24,Customer_30,Pune,Office Chair,Furniture,5,8500,0.05,Cash
+70,2026-06-02,Customer_20,Pune,Mouse,Accessories,5,700,0.1,Credit Card
+71,2026-03-20,Customer_27,Solapur,Mouse,Accessories,3,700,0,Credit Card
+72,2026-02-25,Customer_27,Nagpur,Headphones,Accessories,4,2500,0,UPI
+73,2026-07-31,Customer_26,Nashik,USB Drive,Accessories,5,500,0.1,Credit Card
+74,2026-04-24,Customer_28,Nashik,Desk,Furniture,5,11000,0,Credit Card
+75,2026-04-19,Customer_20,Pune,Office Chair,Furniture,4,8500,0.05,Credit Card
+76,2026-08-12,Customer_12,Nagpur,USB Drive,Accessories,2,500,0.1,UPI
+77,2026-01-03,Customer_09,Pune,Monitor,Electronics,1,12000,0,Debit Card
+78,2026-12-28,Customer_02,Solapur,Office Chair,Furniture,4,8500,0.1,UPI
+79,2026-12-25,Customer_19, Mumbai ,Laptop,Electronics,5,55000,0.05,Credit Card
+80,2026-12-05,Customer_11,Solapur,Office Chair,Furniture,5,8500,0.15,Credit Card
+81,2026-08-17,Customer_04,Mumbai,Headphones,Accessories,5,2500,0.1,UPI
+82,2026-03-20,Customer_23,Nagpur,Keyboard,Accessories,4,1500,0.15,UPI
+83,2026-07-12,Customer_22,Nagpur,Laptop,Electronics,2,55000,0.1,UPI
+84,2026-03-14,Customer_23,Pune,Headphones,Accessories,2,2500,0,Cash
+85,2026-04-24,Customer_14,Nashik,Office Chair,Furniture,2,8500,0.1,Debit Card
+86,2026-03-30,Customer_04,Mumbai,USB Drive,Accessories,4,500,0,Cash
+87,2026-05-13,Customer_17,Solapur,Monitor,Electronics,3,12000,0,Debit Card
+88,2026-09-18,Customer_13,Pune,Office Chair,Furniture,4,8500,0.05,Cash
+89,2026-04-19,Customer_07,Pune,Headphones,Accessories,2,2500,0.15,UPI
+90,2026-04-07,Customer_12,Nashik,Office Chair,Furniture,1,8500,0,Credit Card
+91,2026-03-25,Customer_28,Solapur,Monitor,Electronics,5,12000,0,UPI
+92,2026-07-30,Customer_14,Nashik,USB Drive,Accessories,1,500,0.1,Cash
+93,2026-02-02,Customer_20,Mumbai,Laptop,Electronics,1,55000,0,Debit Card
+94,2026-05-27,Customer_06,Nashik,Desk,Furniture,1,11000,0,Credit Card
+95,2026-04-30,Customer_19,Nagpur,Office Chair,Furniture,3,8500,0.1,Debit Card
+96,2026-10-18,Customer_20,Nagpur,Desk,Furniture,2,11000,0,Debit Card
+97,2026-11-20,Customer_02,Solapur,USB Drive,Accessories,5,500,0.05,Debit Card
+98,2026-01-03,Customer_24,Nashik,Keyboard,Accessories,3,1500,0,UPI
+99,2026-02-28,Customer_17,Mumbai,Mouse,Accessories,3,700,0.15,UPI
+100,2026-11-03,Customer_16,Nashik,Office Chair,Furniture,2,8500,0.1,Credit Card
+101,2026-11-08,Customer_08,Nagpur,USB Drive,Accessories,4,500,0,UPI
+102,2026-09-26,Customer_21,Pune,Monitor,Electronics,5,12000,0,Cash
+103,2026-10-30,Customer_10,Solapur,Monitor,Electronics,4,12000,0.05,Credit Card
+104,2026-12-03,Customer_11,Nashik,Office Chair,Furniture,4,8500,0,Debit Card
+105,2026-08-20,Customer_13,Pune,Mouse,Accessories,4,700,0.05,Credit Card
+106,2026-04-19,Customer_21,Pune,Desk,Furniture,3,11000,0,Cash
+107,2026-11-21,Customer_21,Nashik,Headphones,Accessories,1,2500,0.15,Debit Card
+108,2026-01-17,Customer_08,Pune,Office Chair,Furniture,3,8500,0,Cash
+109,2026-07-21,Customer_21,Nashik,Mouse,Accessories,4,700,0,Credit Card
+110,2026-05-27,Customer_19,Solapur,Headphones,Accessories,3,2500,0.15,UPI
+111,2026-01-07,Customer_23,Solapur,Laptop,Electronics,3,55000,0.05,Credit Card
+112,2026-06-11,Customer_26,Pune,Keyboard,Accessories,4,1500,0,Debit Card
+113,2026-09-20,Customer_26,Nashik,Laptop,Electronics,2,55000,0.05,Credit Card
+114,2026-02-18,Customer_09,Solapur,Laptop,Electronics,3,55000,0.1,Debit Card
+115,2026-04-22,Customer_20,Mumbai,Desk,Furniture,5,11000,0.15,Debit Card
+116,2026-08-22,Customer_28,Solapur,Laptop,Electronics,5,55000,0,Debit Card
+117,2026-01-27,Customer_07,Mumbai,Mouse,Accessories,2,700,0,Credit Card
+118,2026-09-10,Customer_01,Pune,Office Chair,Furniture,5,8500,0.05,Cash
+119,2026-02-21,Customer_21,Nashik,USB Drive,Accessories,5,500,0,Cash
+120,2026-09-23,Customer_14,Nagpur,Desk,Furniture,5,11000,0,Credit Card
+121,2026-05-18,Customer_11,Solapur,Laptop,Electronics,1,55000,0,Credit Card
+122,2026-04-12,Customer_13,Pune,Keyboard,Accessories,5,1500,0.15,Debit Card
+123,2026-03-11,Customer_12,Solapur,Monitor,Electronics,2,12000,0.05,Credit Card
+124,2026-11-18,Customer_16,Nashik,Headphones,Accessories,1,2500,0,Cash
+125,2026-04-14,Customer_29,Solapur,Desk,Furniture,3,11000,0.15,Credit Card
+126,2026-07-18,Customer_10,Mumbai,Monitor,Electronics,3,12000,0.05,Credit Card
+127,2026-04-25,Customer_09,Pune,Desk,Furniture,5,11000,0.05,Credit Card
+128,2026-12-13,Customer_29,Nashik,Office Chair,Furniture,5,8500,0.05,Cash
+129,2026-07-27,Customer_09,Mumbai,Office Chair,Furniture,4,8500,0.15,Credit Card
+130,2026-10-20,Customer_19,Nagpur,Laptop,Electronics,5,55000,0.05,Debit Card
+131,2026-10-10,Customer_26,Nagpur,Monitor,Electronics,2,12000,0.05,UPI
+132,2026-12-16,Customer_07,Pune,Monitor,Electronics,2,12000,0,UPI
+133,2026-05-06,Customer_05,Solapur,Desk,Furniture,3,11000,0,Credit Card
+134,2026-04-22,Customer_12,Nagpur,Office Chair,Furniture,3,8500,0,UPI
+135,2026-08-04,Customer_27,Nashik,Headphones,Accessories,3,2500,0,Debit Card
+136,2026-03-16,Customer_23,Nagpur,Monitor,Electronics,2,12000,0.05,Cash
+137,2026-08-04,Customer_22,Pune,Laptop,Electronics,1,55000,0,UPI
+138,2026-07-31,Customer_23,Mumbai,Mouse,Accessories,3,700,0.15,Debit Card
+139,2026-01-14,Customer_14,Nagpur,Office Chair,Furniture,3,8500,0,Credit Card
+140,2026-03-10,Customer_20,Pune,Laptop,Electronics,3,55000,0,Credit Card
+141,2026-11-07,Customer_08,Pune,Laptop,Electronics,4,55000,0.1,Debit Card
+142,2026-01-12,Customer_21,Pune,Mouse,Accessories,2,700,0,Credit Card
+143,2026-06-17,Customer_27,Solapur,Mouse,Accessories,3,700,0,UPI
+144,2026-03-07,Customer_06,Mumbai,Laptop,Electronics,4,55000,0.15,Cash
+145,2026-12-18,Customer_11,Mumbai,Mouse,Accessories,5,700,0,Debit Card
+146,2026-09-08,Customer_25,Solapur,Monitor,Electronics,3,12000,0.15,Credit Card
+147,2026-03-11,Customer_05,Nagpur,Monitor,Electronics,2,12000,0.1,Cash
+148,2026-12-14,Customer_23,Pune,USB Drive,Accessories,4,500,0,Cash
+149,2026-05-30,Customer_04,Pune,Keyboard,Accessories,5,1500,0.05,Credit Card
+150,2026-07-29,Customer_06,Mumbai,Keyboard,Accessories,5,1500,0,Credit Card
+151,2026-01-29,Customer_10,Nagpur,Keyboard,Accessories,3,1500,0.05,Debit Card
+152,2026-09-10,Customer_10,Solapur,Laptop,Electronics,3,55000,0.15,Credit Card
+153,2026-01-19,Customer_19,Solapur,Monitor,Electronics,5,12000,0,Debit Card
+154,2026-07-31,Customer_06,Pune,Office Chair,Furniture,4,8500,0.1,Credit Card
+155,2026-05-16,Customer_02,Pune,USB Drive,Accessories,1,500,0.1,Debit Card
+156,2026-01-31,Customer_04,Solapur,Desk,Furniture,2,11000,0.05,Cash
+157,2026-09-26,Customer_14,Nashik,Monitor,Electronics,1,12000,0.15,Debit Card
+158,2026-09-09,Customer_21,Solapur,Laptop,Electronics,3,55000,0.05,UPI
+159,2026-11-09,Customer_26,Nashik,Headphones,Accessories,4,2500,0.1,UPI
+160,2026-04-24,Customer_08,Nagpur,Keyboard,Accessories,3,1500,0.15,Debit Card
+161,2026-02-12,Customer_03,Nashik,Keyboard,Accessories,2,1500,0.05,Credit Card
+162,2026-05-30,Customer_14,Solapur,Keyboard,Accessories,3,1500,0.15,Credit Card
+163,2026-12-14,Customer_04,Nagpur,Monitor,Electronics,4,12000,0.15,UPI
+164,2026-05-22,Customer_29,Nagpur,USB Drive,Accessories,4,500,0.15,Cash
+165,2026-09-01,Customer_11,Pune,Keyboard,Accessories,4,1500,0.05,Debit Card
+166,2026-10-19,Customer_26,Pune,Monitor,Electronics,2,12000,0.15,UPI
+167,2026-05-20,Customer_18,Mumbai,Desk,Furniture,4,11000,0.1,Debit Card
+168,2026-04-16,Customer_18,Mumbai,Desk,Furniture,2,11000,0.1,Cash
+169,2026-03-24,Customer_22,Nagpur,Keyboard,Accessories,3,1500,0,Credit Card
+170,2026-12-10,Customer_06,Nashik,Laptop,Electronics,4,55000,0.05,Debit Card
+171,2026-12-09,Customer_02,Mumbai,Office Chair,Furniture,2,8500,0.1,Cash
+172,2026-04-24,Customer_17,Nashik,USB Drive,Accessories,3,500,0,Cash
+173,2026-05-19,Customer_27,Nagpur,Desk,Furniture,2,11000,0,Debit Card
+174,2026-05-27,Customer_08,Nashik,Laptop,Electronics,4,55000,0,Credit Card
+175,2026-10-22,Customer_22,Nagpur,Mouse,Accessories,5,700,0.05,Debit Card
+176,2026-08-12,Customer_29,Pune,Monitor,Electronics,5,12000,0.1,Debit Card
+177,2026-01-09,Customer_19,Mumbai,Mouse,Accessories,3,700,0,Cash
+178,2026-07-07,Customer_10,Solapur,Mouse,Accessories,2,700,0.1,Cash
+179,2026-12-04,Customer_03,Mumbai,USB Drive,Accessories,4,500,0,UPI
+180,2026-07-30,Customer_25,Nagpur,Mouse,Accessories,1,700,0.05,UPI
+181,2026-06-04,Customer_20,Solapur,Desk,Furniture,3,11000,0.1,Debit Card
+182,2026-12-07,Customer_12,Nashik,Headphones,Accessories,4,2500,0,Cash
+183,2026-02-22,Customer_02,Nashik,Desk,Furniture,3,11000,0.05,UPI
+184,2026-10-02,Customer_01,Nagpur,Keyboard,Accessories,4,1500,0.1,Cash
+185,2026-04-25,Customer_08,Nashik,Laptop,Electronics,2,55000,0.15,Debit Card
+186,2026-04-27,Customer_16,Nagpur,Office Chair,Furniture,5,8500,0.15,Debit Card
+187,2026-05-26,Customer_01,Solapur,Office Chair,Furniture,4,8500,0,UPI
+188,2026-12-27,Customer_28,Nashik,Desk,Furniture,4,11000,0.15,Debit Card
+189,2026-05-11,Customer_29,Nashik,USB Drive,Accessories,2,500,0.1,UPI
+190,2026-06-20,Customer_18,Mumbai,Desk,Furniture,1,11000,0,Credit Card
+191,2026-08-10,Customer_19,Solapur,Headphones,Accessories,5,2500,0.15,Debit Card
+192,2026-07-22,Customer_30,Pune,Mouse,Accessories,5,700,0,Cash
+193,2026-07-24,Customer_27,Pune,Laptop,Electronics,5,55000,0,Debit Card
+194,2026-01-14,Customer_08,Nashik,USB Drive,Accessories,5,500,0,UPI
+195,2026-10-26,Customer_24,Pune,Desk,Furniture,4,11000,0.1,Cash
+196,2026-06-02,Customer_08,Mumbai,Desk,Furniture,4,11000,0,UPI
+197,2026-07-05,Customer_12,Nagpur,Desk,Furniture,2,11000,0.15,Cash
+198,2026-12-11,Customer_20,Nagpur,Headphones,Accessories,1,2500,0,UPI
+199,2026-02-27,Customer_03,Mumbai,Headphones,Accessories,2,2500,0,UPI
+200,2026-09-02,Customer_29,Nagpur,Mouse,Accessories,1,700,0.15,UPI
+201,2026-03-25,Customer_10,Nashik,Desk,Furniture,3,11000,0.1,UPI
+202,2026-04-16,Customer_27,Pune,Mouse,Accessories,5,700,0.15,UPI
+203,2026-03-31,Customer_07,Nagpur,Keyboard,Accessories,1,1500,0.1,Cash
+204,2026-01-17,Customer_27,Pune,Desk,Furniture,3,11000,0,Cash
+205,2026-07-09,Customer_26,Solapur,Mouse,Accessories,5,700,0.15,Debit Card
+206,2026-12-30,Customer_16,Nagpur,Monitor,Electronics,2,12000,0,UPI
+207,2026-04-18,Customer_13,Pune,USB Drive,Accessories,5,500,0.15,Cash
+208,2026-04-24,Customer_04,Solapur,Keyboard,Accessories,2,1500,0.05,Debit Card
+209,2026-12-10,Customer_29,Pune,Headphones,Accessories,5,2500,0,Cash
+210,2026-06-01,Customer_11,Nagpur,Desk,Furniture,1,11000,0,Cash
+211,2026-01-08,Customer_26,Solapur,Keyboard,Accessories,1,1500,0.15,Cash
+212,2026-03-23,Customer_27,Mumbai,Monitor,Electronics,5,12000,0,Cash
+213,2026-09-02,Customer_21,Mumbai,Monitor,Electronics,3,12000,0.15,UPI
+214,2026-05-01,Customer_10,Solapur,Office Chair,Furniture,2,8500,0.1,Debit Card
+215,2026-12-10,Customer_18,Mumbai,USB Drive,Accessories,4,500,0.1,Credit Card
+216,2026-05-02,Customer_27,Nagpur,Office Chair,Furniture,5,8500,0,Cash
+217,2026-10-31,Customer_17,Mumbai,Headphones,Accessories,1,2500,0,UPI
+218,2026-09-19,Customer_26,Nagpur,Office Chair,Furniture,5,8500,0.15,Cash
+219,2026-08-26,Customer_11,Nagpur,Monitor,Electronics,2,12000,0,Cash
+220,2026-06-09,Customer_01,Solapur,Keyboard,Accessories,4,1500,0.05,Cash
+221,2026-05-11,Customer_12,Solapur,Mouse,Accessories,5,700,0,Credit Card
+222,2026-08-04,Customer_10,Mumbai,Keyboard,Accessories,4,1500,0.05,Cash
+223,2026-03-17,Customer_29,Nagpur,Laptop,Electronics,5,55000,0,Credit Card
+224,2026-09-16,Customer_21,Pune,Keyboard,Accessories,5,1500,0,Cash
+225,2026-12-10,Customer_28,Nashik,Laptop,Electronics,3,55000,0.05,Cash
+226,2026-07-23,Customer_23,Mumbai,Headphones,Accessories,5,2500,0.15,Credit Card
+227,2026-12-08,Customer_06,Nagpur,Laptop,Electronics,3,55000,0.1,Cash
+228,2026-01-24,Customer_05,Solapur,Office Chair,Furniture,4,8500,0,UPI
+229,2026-04-05,Customer_25,Nagpur,Headphones,Accessories,5,2500,0,UPI
+230,2026-03-30,Customer_12,Nagpur,Desk,Furniture,3,11000,0.15,Debit Card
+231,2026-02-09,Customer_12,Pune,Laptop,Electronics,3,55000,0.05,Credit Card
+232,2026-04-22,Customer_27,Mumbai,Office Chair,Furniture,4,8500,0.05,Credit Card
+233,2026-12-16,Customer_11,Mumbai,Office Chair,Furniture,1,8500,0,Credit Card
+234,2026-04-22,Customer_21,Solapur,Office Chair,Furniture,1,8500,0.05,Debit Card
+235,2026-11-14,Customer_11,Nagpur,Laptop,Electronics,3,55000,0,Cash
+236,2026-09-09,Customer_08,Pune,Office Chair,Furniture,5,8500,0.05,UPI
+237,2026-02-25,Customer_03,Nashik,Monitor,Electronics,4,12000,0.05,UPI
+238,2026-05-22,Customer_02,Solapur,Keyboard,Accessories,4,1500,0,Credit Card
+239,2026-05-23,Customer_25,Mumbai,Office Chair,Furniture,3,8500,0,Credit Card
+240,2026-05-02,Customer_16,Solapur,Laptop,Electronics,3,55000,0,UPI
+241,2026-12-29,Customer_15,Solapur,Laptop,Electronics,5,55000,0.05,Cash
+242,2026-10-09,Customer_10,Mumbai,Desk,Furniture,1,11000,0,Credit Card
+243,2026-04-09,Customer_25,Solapur,Mouse,Accessories,4,700,0.1,UPI
+244,2026-12-21,Customer_29,Pune,Mouse,Accessories,5,700,0,Debit Card
+245,2026-11-07,Customer_17,Nagpur,Desk,Furniture,3,11000,0.1,Credit Card
+246,2026-11-16,Customer_03,Solapur,Office Chair,Furniture,1,8500,0.15,Cash
+247,2026-12-25,Customer_01,Mumbai,USB Drive,Accessories,2,500,0.15,Cash
+248,2026-11-17,Customer_14,Solapur,Mouse,Accessories,3,700,0.05,UPI
+249,2026-12-12,Customer_03,Solapur,Monitor,Electronics,5,12000,0.15,Credit Card
+250,2026-02-12,Customer_21,Pune,Headphones,Accessories,1,2500,0,Credit Card
+9,2026-05-22,Customer_07,Solapur,Laptop,Electronics,3,55000,0,Credit Card
